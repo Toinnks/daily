@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "四季庭院餐厅星河路店",
+  "food": "铁板牛仔骨,私房豆腐,庭院大麻球,私房地锅鸡,河虾酱油蒸,金牌跳舞鸡,这么大麻球,特色酸菜鱼,面包诱惑,特色烤鱼,菠萝油条虾,黄金炒饭,椒盐土豆丝,清蒸鲈鱼,土豆丝,蔬菜沙拉,糖醋排骨,金牌酱香肉",
+  "avg_price": "¥76",
+  "food_series": [
+    "杭帮菜",
+    "其他江浙菜",
+    "江浙菜"
+  ],
+  "open_hours": "营业中 09:00-13:30",
+  "phone": "057189185897",
+  "address": "浙江省杭州市临平街道星河路61号临平绿城蓝庭",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.6",
+  "kouwei_score": "4.6",
+  "environment_score": "4.6",
+  "server_score": "4.6",
+  "url": "https://you.ctrip.com/food/hangzhou14/11403015.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100n0k000000ch6n85AD7_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100d0k000000cglvf2C0E_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100p0k000000cgjk8518C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10070k000000cv1g0485B_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100f0k000000chnco5F35_C_400_400.jpg"
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "德克士临平乐慧店",
+  "food": "魔法大鸡块,红薯薯角,魔法鸡块,火腿蛋丹麦,照烧鸡腿饭餐,熏烤嫩鸡堡餐,椰香咖喱鸡腿饭,品牌日脆皮手枪腿,美式甜心薯角,酱烧肥牛脆皮卷餐",
+  "avg_price": "¥33",
+  "food_series": [
+    "西式快餐",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 10:00-00:00",
+  "phone": "0571-88662587",
+  "address": "南兴路138号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "4.5",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/15652748.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100j0k000000ch74s6349_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100i0k000000cf0o2EE8F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10060k000000ciodx8E1F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100h0k000000cf65f8E97_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10060k000000cfeftDAA4_C_400_400.jpg"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "政兴电竞",
+  "address": " 宏达路1号501室5-1商铺",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/3d6a6cf9b327133259ce2b9cd6ea06a370908.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "位于润达广场内",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥22/人",
+  "comment_count": "27条",
+  "url": "https://m.dianping.com/shop/l2DolPgvvV4OOaY5",
+  "activity_list": [
+    {
+      "activity_desc": "【新店新用户】29.9到帐100网",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/bd19db8da266fdad637813c8cdd14dcf584246.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售800+"
+    },
+    {
+      "activity_desc": "3060ti大厅12小时包时8点晚上8点 停车免费",
+      "activity_img_url": "https://p1.meituan.net/merchantpic/cc180d2463955fb4cfbc739ee08fe2c091605.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "25",
+      "activity_sales": "年售100+"
+    }
+  ]
+}

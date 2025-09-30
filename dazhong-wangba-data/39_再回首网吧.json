@@ -1,0 +1,28 @@
+{
+  "name": "再回首网吧",
+  "address": " 红丰路435号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/c2a19b983369b7007aee537e05e7b6e3103170.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距临平新天地步行1.5km",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥33/人",
+  "comment_count": "5条",
+  "url": "https://m.dianping.com/shop/k9qyQrAfXXphqUYT",
+  "activity_list": [
+    {
+      "activity_desc": "新会员 充 29 等于 60 网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/26b71a851afd4e464235037b047484371629584.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "新会员 充 18 等于 35 网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/26b71a851afd4e464235037b047484371629584.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "18",
+      "activity_sales": "年售100+"
+    }
+  ]
+}

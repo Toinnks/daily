@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "顾一碗馄饨烧麦水景城店",
+  "food": "葱油拌面,鲜肉大馄饨,广式腊味煲仔饭,卤味鸭腿饭,肉丝干拌面,鲜笋烧麦,开洋鲜肉大馄饨,笋尖烧卖,笋尖鲜肉小馄饨,特色肉燥拌面,牛肉粉丝汤,台湾卤肉饭,方糕装,优质精品稻花香米,生笋尖小馄饨,生虾仁鲜肉烧卖",
+  "avg_price": "¥22",
+  "food_series": [
+    "小吃",
+    "快餐简餐",
+    "面食"
+  ],
+  "open_hours": "营业中 09:00-21:00",
+  "phone": "057186160730",
+  "address": "浙江省杭州市临平区南苑街道世纪大道西559号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.3",
+  "kouwei_score": "4.3",
+  "environment_score": "4.3",
+  "server_score": "4.2",
+  "url": "https://you.ctrip.com/food/hangzhou14/15979042.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100t0k000000ceqry3E5F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10090k000000cl7na9A84_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10020k000000cmtg1B2E5_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100o0k000000cdi8v7EBC_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100r0k000000chcplB507_C_400_400.jpg"
+  ]
+}

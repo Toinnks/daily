@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "露天西餐厅麦道店",
+  "food": "牛肉小汉堡,黑松露海鲜焗饭,芥末虾球,惠灵顿牛排,贝果汉堡,舒芙蕾,冰鲜西冷牛排",
+  "avg_price": "¥277",
+  "food_series": [
+    "西餐"
+  ],
+  "open_hours": "休息中 11:00营业",
+  "phone": "暂无",
+  "address": " 南苑街道临平南苑街103号麦道大厦1F ",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/131615507.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0101d120009ildihk07CD_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0101y120009ikzl5kC3B2_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01008120009ikzagfF3E7_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0105g120009ild7wsAD99_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01055120009ikyxzh1D13_C_400_400.jpg"
+  ]
+}

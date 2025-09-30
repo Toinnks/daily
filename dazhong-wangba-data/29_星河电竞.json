@@ -1,0 +1,34 @@
+{
+  "name": "星河电竞",
+  "address": " 仙塘西街26-32号二楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/4830db12200c8e262a03ce374f050d5e1562258.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/f5406536bbc5375877a2f395630538f31227553.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/10a884ea55dba456e66afbd6f03eaa141262732.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/2a8f9aaa7a635cfa1a783712f47ce43d1283546.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/4a46021acf5bb8fffcd9efef511f52b81244102.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线乔司站出入口步行810m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥21/人",
+  "comment_count": "23条",
+  "url": "https://m.dianping.com/shop/G2Wsh5CVstzU2tsv",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专享】星河电竞30网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/cff9ef1f5f2a426c6088e73c29d3ed74146335.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "9",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "网咖包厢10小时畅玩",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/cb10dce0ca78022affbf51a5f0d366f2161484.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "55",
+      "activity_sales": "年售22"
+    }
+  ]
+}

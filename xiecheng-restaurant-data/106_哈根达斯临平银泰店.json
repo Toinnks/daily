@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "哈根达斯临平银泰店",
+  "food": "莓果精灵冰淇淋菜式,哈密瓜冰淇淋,冰香草拿铁,爱富歌托咖啡,木马童年蛋糕冰淇淋,花生三步曲板烧冰淇淋套餐,水果嘉年华冰淇淋欢聚锅,酱果美莓奶昔冰淇淋,妃亭黑巧克力装饰球单个装,柚一夏蛋糕冰淇淋,抹茶品脱冰淇淋,夏洛特蛋糕冰淇淋,融情夏威夷蛋糕冰淇淋,悦舞精灵堂食冰淇淋菜式,炙爱黄桃蛋糕冰淇淋,日式焙茶拿铁风味单球杯,甜蜜连连看创意冰淇淋菜式,花果绽放下午茶套餐",
+  "avg_price": "¥64",
+  "food_series": [
+    "冰激凌",
+    "面包甜点"
+  ],
+  "open_hours": "营业中 10:00-22:00",
+  "phone": "0571-86104510",
+  "address": "南苑街道世纪大道西1号127号商铺",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "5",
+  "kouwei_score": "5.0",
+  "environment_score": "3.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/22582841.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100r14000000wh9qc74BE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100u14000000witjt8B28_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0104i120008z4ep68A12D_C_400_400.png",
+    "https://dimg04.c-ctrip.com/images/100b14000000wl8iq4DCA_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01073120008z4kb7p1F66_C_400_400.jpg"
+  ]
+}

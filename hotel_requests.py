@@ -193,55 +193,6 @@ class QunarHotelSpider:
         address = soup.find('p', class_='sub-desc')
         hotel_data['address'] = address.get_text(strip=True) if address else ""
 
-        # # 6. 解析交通信息
-        # map_car = soup.find('div', class_='map-car-right')
-        # print(map_car)
-        # hotel_data['map_car_info'] = map_car.get_text(strip=True) if map_car else ""
-        #
-        # # 7. 解析房间列表
-        # hotel_data['room_list'] = []
-        # room_items = soup.find_all('li', class_='prod-item')
-        #
-        # for i, room in enumerate(room_items, 1):
-        #     room_data = {}
-        #     room_key = f"room{i}"
-        #
-        #     # 房间图片
-        #     img_box = room.find('div', class_='img-box')
-        #     room_data['room_img'] = img_box.find('img')['src'] if img_box and img_box.find('img') else ""
-        #
-        #     # 房间名称
-        #     room_title = room.find('p', class_='vendor-romm-title')
-        #     room_data['room_name'] = room_title.find('span').get_text(strip=True) if room_title and room_title.find(
-        #         'span') else ""
-        #
-        #     # 房间信息（面积、床型等）
-        #     room_info = room.find('p', class_='room-price-info')
-        #     if room_info:
-        #         info_spans = room_info.find_all('span', class_='room-rt-info')
-        #         room_data['room_info'] = [span.get_text(strip=True) for span in info_spans]
-        #     else:
-        #         room_data['room_info'] = []
-        #
-        #     # 房间价格
-        #     price_tag = room.find('p', class_='price')
-        #     if price_tag:
-        #         # 移除¥符号并清理空白
-        #         price_text = price_tag.get_text(strip=True).replace('¥', '').strip()
-        #         room_data['room_price'] = price_text
-        #     else:
-        #         room_data['room_price'] = ""
-        #
-        #     # 房间规则
-        #     rule_tag = room.find('p', class_='basic-list')
-        #     if rule_tag and rule_tag.find('span'):
-        #         room_data['room_rule'] = rule_tag.find('span').get_text(strip=True)
-        #     else:
-        #         room_data['room_rule'] = ""
-        #
-        #     # 将房间数据添加到列表中
-        #     hotel_data['room_list'].append(room_data)
-
         return hotel_data
 
     def save_hotel_data(self, hotel_data):

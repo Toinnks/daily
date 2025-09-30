@@ -1,0 +1,34 @@
+{
+  "name": "杰拉电竞·网咖(杭州钱塘区龙湖金沙天街店)",
+  "address": " 金沙大道560号龙湖天街步行街2楼203室（天街4号门车库入口）",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/e6185fd24705166a99358504e017c6902456158.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/98c38b142da83e5d1493ebe66960c8732302366.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/5b3cf33cbe0246f11adac2a4a0cb30e72046444.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/41afaa26b492767253179051fdfcdc651762684.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/317d30a8f68bb193ad5aac957cab59fa1943510.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1号线金沙湖站A口步行390m",
+  "rank": "暂无",
+  "avg_score": "4.7",
+  "else_score": "暂无",
+  "avg_price": "¥28/人",
+  "comment_count": "1018条",
+  "url": "https://m.dianping.com/shop/k5LJfQDCraeGQmSL",
+  "activity_list": [
+    {
+      "activity_desc": "（新会员专享）100网费+饮品5折券",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "（新会员专享）200网费+奶茶1杯",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/c4f3b72942f46dd0930679a0bef9532c65008.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "100",
+      "activity_sales": "年售33"
+    }
+  ]
+}

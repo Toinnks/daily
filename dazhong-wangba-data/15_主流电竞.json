@@ -1,0 +1,35 @@
+{
+  "name": "主流电竞",
+  "address": " 南苑街道新城路55-57号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/4e305b2a3cecb6ee9cf94a3d03095f651909759.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/116f15985b8bcd34319fbd4ccb277a292028205.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/3004756160c217078dbacf33a75f44f12021841.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/302d91b220eb9915fa04bf982cab06ba1045564.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/53547d32a7a2aab84833276acdd15cfb1004630.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/af939ece0f878fb37f4daffa9571123c177392.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线临平站A口步行890m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥29/人",
+  "comment_count": "12条",
+  "url": "https://m.dianping.com/shop/GaqLn53Hl4y0g0Au",
+  "activity_list": [
+    {
+      "activity_desc": "【新老会员】35得50网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/303d22cf9595a953021eccdbbc05d9c0449523.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "35",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "【通宵特惠8小时】0:00-8:00/限大厅使用",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/bfa829d41e90d6b219b074aa89378692128596.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "10",
+      "activity_sales": "年售700+"
+    }
+  ]
+}

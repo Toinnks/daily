@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "新三元政法街店",
+  "food": "糖醋里脊,卤鸭,梭子蟹炒年糕,片儿川面,猪脚烧鸡爪,肉丝拌面,红烧大肠,大肠炒面,四季豆,飞饼,川香仔排,年糕烧黄鱼,葱焖鸭",
+  "avg_price": "¥70",
+  "food_series": [
+    "江浙菜"
+  ],
+  "open_hours": "营业中 10:00-13:30",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区政法街169号（近家乐福）",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "5.0",
+  "environment_score": "5.0",
+  "server_score": "5.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/8278478.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0106c12000cgg2t4vCCD0_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0103e12000g6dfa8j78F6_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0105h12000g6dh5hp749C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0101c12000g6deg68E961_C_400_400.jpg"
+  ]
+}

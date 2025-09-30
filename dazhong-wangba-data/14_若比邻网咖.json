@@ -1,0 +1,28 @@
+{
+  "name": "若比邻网咖",
+  "address": " 乔莫西路401号泽怀广场5楼511若比邻网吧",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/poipicadd/8b46e91dfb09497de7535a8e178afb9b123916.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁9号线翁梅站B3口步行210m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "￥2020/人",
+  "comment_count": "3条",
+  "url": "https://m.dianping.com/shop/k99Ic3zE3Yg5KS2g",
+  "activity_list": [
+    {
+      "activity_desc": "新会员（19.9得100）网费",
+      "activity_img_url": "https://p1.meituan.net/dpmerchantpic/e06a803952abae6e05705ee1ad39ec5f112314.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售80+"
+    },
+    {
+      "activity_desc": "新会员（299得998）网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/b2617f416a5cfa95f85ab365a308fc5990384.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "299",
+      "activity_sales": "暂无"
+    }
+  ]
+}

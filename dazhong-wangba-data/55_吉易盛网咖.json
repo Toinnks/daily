@@ -1,0 +1,28 @@
+{
+  "name": "吉易盛网咖",
+  "address": " 吉易盛购物广场301室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p1.meituan.net/dpmerchantpic/9cc3a4782d46c96ab1463d581cac2c7940677.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁3号线星桥站A口步行1.3km",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥17/人",
+  "comment_count": "22条",
+  "url": "https://m.dianping.com/shop/H5sLsZOWU3LdRxO9",
+  "activity_list": [
+    {
+      "activity_desc": "网咖310网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/73f53b0e34c81f56d0d9bac2603cfe82715505.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "180",
+      "activity_sales": "年售17"
+    },
+    {
+      "activity_desc": "网咖1000网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/73f53b0e34c81f56d0d9bac2603cfe82715505.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "425",
+      "activity_sales": "年售3"
+    }
+  ]
+}

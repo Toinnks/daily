@@ -1,0 +1,32 @@
+{
+  "name": "迪来网咖(萤火虫店)",
+  "address": " 兴起路518-1号二楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/13a336e159b9aeb90e1e1a65e54892172308919.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/59601b37917bb3e2b0ef2cf24580c5c02050731.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/719894ee6a369ab510ada29f5e1a0d372049921.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥29/人",
+  "comment_count": "21条",
+  "url": "https://m.dianping.com/shop/H9WawPkZgMUtxFB2",
+  "activity_list": [
+    {
+      "activity_desc": "【老会员加油包】49.9得100网费",
+      "activity_img_url": "https://p1.meituan.net/digitalqrcode/96b7d36bfb1464b7607c3e1f9cc0b6b362999.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "49",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "【通宵畅玩】大厅包夜24:00-次日8:00",
+      "activity_img_url": "https://p0.meituan.net/digitalqrcode/645f1e2702c37c3e0d5ff21d525a922651041.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售80+"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "杰拉电竞·网咖(杭州余杭振兴西路店)",
+  "address": " 振兴西路62-72号二楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/913ef784b39589dfacd414fabddbac8f366482.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁9号线荷禹路站C口步行450m",
+  "rank": "暂无",
+  "avg_score": "3.5",
+  "else_score": "机器:3.5 环境:3.4 服务:3.5 ",
+  "avg_price": "¥16/人",
+  "comment_count": "144条",
+  "url": "https://m.dianping.com/shop/H23ssexoOwiYjMmx",
+  "activity_list": [
+    {
+      "activity_desc": "（老客专享团餐）88网费+3小时畅玩",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "88",
+      "activity_sales": "年售1.0万+"
+    },
+    {
+      "activity_desc": "（新老会员通用套餐）冲300得600+饮品一杯",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/3d3362e92c30ac9f746e2643c811c97f160994.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "300",
+      "activity_sales": "年售80+"
+    }
+  ]
+}

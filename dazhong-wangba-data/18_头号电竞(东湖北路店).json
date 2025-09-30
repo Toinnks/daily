@@ -1,0 +1,32 @@
+{
+  "name": "头号电竞(东湖北路店)",
+  "address": " 东湖北路94号2楼201室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/5693729e1a8a70757cf99d2261ed2b15410146.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/68ca506016ba27052cde198fa8668e9f109079.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/2318b373b47c5fd05dc4d80499dab78d123718.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距银泰百货步行1.4km",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "￥128/人",
+  "comment_count": "40条",
+  "url": "https://m.dianping.com/shop/G6w5y5kE0USC74Yq",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专享】19.9到账100网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/37fd4f0cec94118ba246a56396eaccd7184253.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "17",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "【新会员专享】189到账400网费",
+      "activity_img_url": "https://p0.meituan.net/digitalqrcode/25ad4a4624e3427e07070faba39668b5193935.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "187",
+      "activity_sales": "年售34"
+    }
+  ]
+}

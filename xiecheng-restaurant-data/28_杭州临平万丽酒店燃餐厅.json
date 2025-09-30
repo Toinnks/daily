@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "杭州临平万丽酒店燃餐厅",
+  "food": "冰淇淋,生鱼片,刺身,提拉米苏,龙趸鱼汤,波士顿龙虾,煎鳕鱼,三文鱼,小龙虾,焦糖布丁,芝士蛋糕,烤生蚝,澳洲安格斯黑战斧牛排",
+  "avg_price": "¥245",
+  "food_series": [
+    "自助餐"
+  ],
+  "open_hours": "营业中 06:30-22:00",
+  "phone": "0571-89355626",
+  "address": "南苑街道人民大道607号万丽酒店1层",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/22582133.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/01006120008nfsn2412DE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01025120008nfslxfD1D9_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0101s12000a3o545fED30_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100t14000000wepjgA734_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0103m12000a3o537jD862_C_400_400.jpg"
+  ]
+}

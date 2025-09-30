@@ -1,0 +1,34 @@
+{
+  "name": "飞腾电竞馆(银桥路店)",
+  "address": " 银桥路26号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/a1ad3f09ae7b19202818968d9865a5c91862783.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/9c8712ba0af773a2cd3ee901868b78cd1949013.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/96bf42c348ba93113bdf5cb438e39aae2083056.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/23e83fbcc250595f31aaaff41a8b25d42049417.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/d7a323659d87dba1797c3878f9b049d2126384.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥123/人",
+  "comment_count": "37条",
+  "url": "https://m.dianping.com/shop/k6qq0La8FmC0lYTF",
+  "activity_list": [
+    {
+      "activity_desc": "新会员99.9网费充值到账300",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/69efbcecd5bcff1df674d5798f0550f850164.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "99",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "新会员 69.9网费充值到账200",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/69efbcecd5bcff1df674d5798f0550f850164.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "69",
+      "activity_sales": "年售70+"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "大神DSWK电竞(华元欢乐城店)",
+  "address": " 迎宾路欢乐城喜悦1幢101室401",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/5b52c336ea6ffbaaa767cf2115f80066274151.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线南苑站出入口步行160m",
+  "rank": "临平区网吧/电竞好评榜 · 第3名",
+  "avg_score": "4.6",
+  "else_score": "暂无",
+  "avg_price": "¥26/人",
+  "comment_count": "3573条",
+  "url": "https://m.dianping.com/shop/jw3UKecSAyMKXCa4",
+  "activity_list": [
+    {
+      "activity_desc": "美团大神新会员5小时加20网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/ee514482af094f3ad7c6b9f13e7a20cf95750.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "老会员488套餐",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/431ec7e8dde2dc9e3038e1ca221207012206115.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "488",
+      "activity_sales": "年售60+"
+    }
+  ]
+}

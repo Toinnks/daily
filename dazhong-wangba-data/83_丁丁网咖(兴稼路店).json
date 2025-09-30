@@ -1,0 +1,34 @@
+{
+  "name": "丁丁网咖(兴稼路店)",
+  "address": " 九堡家苑14排38~41号2楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/56802c8e1a697fec4b5a651f05a3e366294660.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/e04be5e09eebae365855125918936089277331.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/ce8596e7e06f58e7569159b2534ccba1335538.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/23c35e388b886e178bc7861a2dae2f88344938.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/0260a8daa6f0db3cb6a570a781024afb352377.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1/9号线客运中心站F2口步行750m",
+  "rank": "暂无",
+  "avg_score": "3.4",
+  "else_score": "暂无",
+  "avg_price": "¥32/人",
+  "comment_count": "198条",
+  "url": "https://m.dianping.com/shop/G3GRfEWX4BZrgswg",
+  "activity_list": [
+    {
+      "activity_desc": "【早鸟票】上午7点到下午1点畅玩（单双包不可用）",
+      "activity_img_url": "https://p1.meituan.net/merchantpic/c22af62172f900afb36200297871c406278718.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "6",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "【老会员专享】499到账1100网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/0d26b0980d3816972301804100e27c8062191.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "499",
+      "activity_sales": "年售16"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "网鱼电竞(杭州临平银泰店)",
+  "address": " 世纪大道西11号305-306",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/5f284c07dbc83f45432fed4abfafd0a5597595.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/17ed3d7a5f5fd81f016ae46c90aeb9e8604487.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/8543b0d8a3d94e95c290359ec31f19ea445584.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线临平站D1口步行170m",
+  "rank": "临平区网吧/电竞热门榜 · 第1名",
+  "avg_score": "4.8",
+  "else_score": "暂无",
+  "avg_price": "¥23/人",
+  "comment_count": "567条",
+  "url": "https://m.dianping.com/shop/k1xtoYLAWG05dl2j",
+  "activity_list": [
+    {
+      "activity_desc": "40网费+1杯手工饮品",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/fb570ea94b8a9c9e92bfda00ea6542cf238160.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "49",
+      "activity_sales": "年售21.8万+"
+    },
+    {
+      "activity_desc": "100网费+1杯手工饮品",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/41cf8e44788e0bee6475584c32c84a4f239079.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "99",
+      "activity_sales": "年售3.6万+"
+    }
+  ]
+}

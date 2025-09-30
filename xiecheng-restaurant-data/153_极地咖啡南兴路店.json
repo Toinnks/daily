@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "极地咖啡南兴路店",
+  "food": "扬州炒饭,牛肉面,水果拼盘,小果盘,骨牛排,火腿三明治,黑胡椒牛排,芒果牛奶,青椒牛柳蛋炒饭,沙拉,黑胡椒汁,纽西兰腓力牛排,蓝山咖啡,花生米",
+  "avg_price": "¥60",
+  "food_series": [
+    "西餐",
+    "其他西餐",
+    "咖啡店"
+  ],
+  "open_hours": "营业中 09:00-01:00",
+  "phone": "0571-86250222",
+  "address": "浙江省杭州市临平区人民大道711-1号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/5146126.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100o0k000000bt2jv153A_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100k0k000000btuhzEFAB_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100r0k000000bsu01D4DE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100l0k000000btomgDAFF_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100d0j000000b04c044AE_C_400_400.jpg"
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "猫扑电竞网咖",
+  "address": " 龙湖金沙天街步行街3楼301室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/14de65457b3fa7a0fd12b82c879fd1be885877.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/7506a588e8d930da1150dd3073a0951b1138799.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/d918844af915ba32f21166059ddf966b1014236.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1号线金沙湖站A口步行400m",
+  "rank": "钱塘区网吧/电竞热门榜 · 第6名",
+  "avg_score": "4.3",
+  "else_score": "暂无",
+  "avg_price": "¥20/人",
+  "comment_count": "1013条",
+  "url": "https://m.dianping.com/shop/k5eDF5pXGVAcN877",
+  "activity_list": [
+    {
+      "activity_desc": "【新人专享】199得600网费+可乐一杯",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/c02c9e8660dcda3270bf0aad927bdc37209552.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "199",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "400网费+指定饮品一杯（新会员专享套餐）",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/3d259028cb47ae915cca9c25d893eb03928977.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "199",
+      "activity_sales": "年售10"
+    }
+  ]
+}

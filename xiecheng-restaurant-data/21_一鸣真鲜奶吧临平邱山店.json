@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "一鸣真鲜奶吧临平邱山店",
+  "food": "鲜奶吐司,半熟芝士,奶香蛋挞,鲜蔬牛肉大口饭团,无蔗糖酸奶,烟熏鸡肉三明治,香葱大阪烧,杨枝甘露酸奶,芒果黄桃酸奶,澳瑞鲜牛奶,澳奶,热狗酥,酸奶草莓蛋挞,火腿鲜蔬羊角三明治,芒果物语面包,无蔗糖坚果杯,真鲜纯奶,DIY酸奶原味",
+  "avg_price": "¥19",
+  "food_series": [
+    "面包甜点",
+    "饮品"
+  ],
+  "open_hours": "营业中 05:30-23:00",
+  "phone": "4001365365",
+  "address": "临平街道邱山大街461号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.4",
+  "kouwei_score": "4.4",
+  "environment_score": "4.6",
+  "server_score": "4.4",
+  "url": "https://you.ctrip.com/food/hangzhou14/8568867.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0100n120009ytdk8l689B_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10040k000000cfxo44912_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0k000000cls2t69DA_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100j0k000000cgou9B155_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100q0k000000chy817999_C_400_400.jpg"
+  ]
+}

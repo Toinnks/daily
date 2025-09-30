@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "余味餐厅临平店",
+  "food": "农家炒时蔬,精品卤鸭,蒜香铁板虾,印度飞饼,秘制羊肉,乌鸡猪肚煲,农家沃豆腐,抱腌海鲈鱼,广式蒸钱江鲻鱼,余味铁板虾,精品卤鸭半只",
+  "avg_price": "¥68",
+  "food_series": [
+    "农家菜"
+  ],
+  "open_hours": "营业中 10:00-13:30",
+  "phone": "057186187979",
+  "address": " 临平东湖南路与东西大道交叉口(高地社区对面) ",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "4.0",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/8461535.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0104k12000g6difa406AB_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0102c12000cm1ors51930_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0102w12000g6djcktC3EB_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0106r12000g6drj0b8F29_C_400_400.jpg"
+  ]
+}

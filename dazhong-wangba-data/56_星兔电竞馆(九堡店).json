@@ -1,0 +1,28 @@
+{
+  "name": "星兔电竞馆(九堡店)",
+  "address": " 九堡家苑二区一幢8号商铺",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/eb31ac8938bf342d4ab4474e79eafb75156013.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁1/9号线客运中心站C2口步行490m",
+  "rank": "暂无",
+  "avg_score": "3.9",
+  "else_score": "机器:4.2 环境:3.8 服务:3.8 ",
+  "avg_price": "¥18/人",
+  "comment_count": "416条",
+  "url": "https://m.dianping.com/shop/jorLE87ABC7Jgklb",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专享】26.9得130网费+一罐可乐",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/5c3a61dd0bb173793d1c4506162f816564803.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "23",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "【全场通用】全场8小时无限畅玩（50系暂不支持）",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/fe1996137b2c356e17c5cbacae6b9285340867.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "55",
+      "activity_sales": "年售500+"
+    }
+  ]
+}

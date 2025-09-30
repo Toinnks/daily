@@ -1,0 +1,28 @@
+{
+  "name": "点点网咖(杭州万佳路店)",
+  "address": " 朝阳村万佳路28号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/ce29f78c8a239811c554cc1cb010325295602.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "暂无",
+  "rank": "临平区网吧/电竞热门榜 · 第2名",
+  "avg_score": "4.1",
+  "else_score": "机器:4.0 环境:4.1 服务:4.1 ",
+  "avg_price": "¥12/人",
+  "comment_count": "204条",
+  "url": "https://m.dianping.com/shop/kaCUpJEw87zlST74",
+  "activity_list": [
+    {
+      "activity_desc": "白天大厅包时段07:00-19:00",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/7397aebaacd23950afd46e209987ae4668628.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "28",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "【新会员专享】58得158网费",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/57db4484693cba244d08e6fdf6e534a445622.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "58",
+      "activity_sales": "年售100+"
+    }
+  ]
+}

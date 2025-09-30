@@ -1,0 +1,30 @@
+{
+  "name": "火神网咖(君临广场店)",
+  "address": " 南大街271号君临广场F2层-9室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/ba75ebc86dd75f368d285bc2a6d8735f1047199.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线临平站E口步行670m",
+  "rank": "临平区网吧/电竞热门榜 · 第9名",
+  "avg_score": "3.5",
+  "else_score": "暂无",
+  "avg_price": "¥22/人",
+  "comment_count": "245条",
+  "url": "https://m.dianping.com/shop/G8lH7kGORZTatOsn",
+  "activity_list": [
+    {
+      "activity_desc": "(新会员)网费50",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/da84d32ab776a0ed615f1fecc2cbec701711285.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "18",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "【老会员专用】3小时包时套餐 全天可用",
+      "activity_img_url": "https://p1.meituan.net/dpmerchantpic/31bf15f3129e4f598f00bc96aad47eb21494997.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "9",
+      "activity_sales": "年售400+"
+    }
+  ]
+}

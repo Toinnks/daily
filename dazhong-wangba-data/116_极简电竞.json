@@ -1,0 +1,35 @@
+{
+  "name": "极简电竞",
+  "address": " 文居街1001号宝龙城市广场二区MALL1号楼等一层M1-L1-008室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/88b148b897b267d3eff89caad2bd5cfd311995.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/e988779d6689929cf583ee80c3bea418292511.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/51274f34b183d28cbba5d31dcfd7560596823.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/945ef333f00218091c4518f0273a8b5198078.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/5bff831f309d1fdcef636c8f7ec3c427184169.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/4c3abd971a915e8104370181a5e10ee6567546.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "位于富阳宝龙城市广场内",
+  "rank": "富阳区网吧/电竞好评榜 · 第2名",
+  "avg_score": "4.8",
+  "else_score": "暂无",
+  "avg_price": "¥20/人",
+  "comment_count": "201条",
+  "url": "https://m.dianping.com/shop/G3PPafAQFiE9rDfW",
+  "activity_list": [
+    {
+      "activity_desc": "新会员三小时体验卡（大厅和多人包厢）",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/1f302952a9d1580f2e5a1405f9cf8ffc303078.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "15",
+      "activity_sales": "年售700+"
+    },
+    {
+      "activity_desc": "新会员三小时体验卡（大厅多人包厢＋指定饮品2选1）",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/009c7ae1ead79b6bdb9ea21e520bed60302875.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售100+"
+    }
+  ]
+}

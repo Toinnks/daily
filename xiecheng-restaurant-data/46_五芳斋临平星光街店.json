@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "五芳斋临平星光街店",
+  "food": "大肉粽,香菇焖鸡饭,大馄饨,蛋黄鲜肉粽,鸡汤小馄饨,麻麻辣辣米线,酱烧排骨面,玉仔虾仁烧卖,三腊味煲仔饭,绍兴梅菜肉饭套餐,大碗外婆饭,五芳中肉粽,宫爆鸡丁饭简餐",
+  "avg_price": "¥25",
+  "food_series": [
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 10:00-20:00",
+  "phone": "057186555665",
+  "address": "浙江省杭州市临平区星光街1082号好君湖国际大酒店一楼商铺",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "5.0",
+  "server_score": "5.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/12966630.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100c0k000000cmdwaF653_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10080k000000cl82d1454_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100o0k000000ce4o85D0C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100c0k000000cm152D3E4_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100r0k000000ccte6F1A7_C_400_400.jpg"
+  ]
+}

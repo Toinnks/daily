@@ -1,0 +1,34 @@
+{
+  "name": "小盈电竞(下沙店)",
+  "address": " 下沙街道高沙路147号2楼（高沙路地铁站C2口步行310米）",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/795924ae11a23dc85bf4f2297ba3f0e02006605.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/938688c0acd17df7d8889b2128cfd4a52585639.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/23bec10ecd31ebbf754520d72a1f03b41318322.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/550d2e6a88e41ae0a294b03e98b002ff1407097.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/ee1ee9f9a50a4e43a6a2c39b2f1c3acb234252.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1号线高沙路站C1口步行430m",
+  "rank": "钱塘区网吧/电竞好评榜 · 第3名",
+  "avg_score": "4.6",
+  "else_score": "暂无",
+  "avg_price": "¥16/人",
+  "comment_count": "566条",
+  "url": "https://m.dianping.com/shop/l6t2dWePmuqGoT2g",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专享】100网费＋1杯机打饮料",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/c2c47982f30929c5cf548c42392215fe575760.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "21",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "【新会员6小时包时段】大厅区游戏区全天任选6小时",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/c511fe838f686f076e0d28ad8a632bdc468300.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "24",
+      "activity_sales": "年售300+"
+    }
+  ]
+}

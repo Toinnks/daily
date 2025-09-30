@@ -1,0 +1,28 @@
+{
+  "name": "飞速网咖(蜗牛广场店)",
+  "address": " 万悦城蜗牛广场二楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "https://p0.meituan.net/dpmerchantpic/f5e1f975634075f79c3bcd8f0c9d57f411862.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "位于嘉丰万悦城蜗牛广场内",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥25/人",
+  "comment_count": "37条",
+  "url": "https://m.dianping.com/shop/k8459uWbLtYtxqiZ",
+  "activity_list": [
+    {
+      "activity_desc": "【新老会员4060区5小时体验】+免费停车",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/ec78ea1868b6331ab1a4f270e81f7f6612236.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "【卓威包厢】24小时畅玩+免费停车",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/4612e02a48217073dfbdb5a32caac62f73518.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "95",
+      "activity_sales": "年售2"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "必胜客莱蒙店",
+  "food": "西班牙海鲜饭,牛排,海鲜至尊比萨（芝心普通装）,超级至尊比萨（芝心普通装）,欧式培根炒饭,抹茶雪域蛋糕,意面,榴莲多多比萨,黄金芝士千层面,鸡翅",
+  "avg_price": "¥91",
+  "food_series": [
+    "西餐",
+    "其他西餐"
+  ],
+  "open_hours": "暂无",
+  "phone": "0571-86203061",
+  "address": "临平藕花洲大街303号沃尔玛超市一楼",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "4.5",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/8535948.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0100d12000953lfww79B3_C_400_400.png",
+    "https://dimg04.c-ctrip.com/images/01072120008r8zbczB8C4_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01052120008r8za73E26C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0102b120008r8zfvl3BFD_C_400_400.png",
+    "https://dimg04.c-ctrip.com/images/01015120008r8z7q83358_C_400_400.png"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "汉堡王余之城店",
+  "food": "霸王鸡腿皇堡,新蔬菜色拉,霸王鸡盒,狠霸王牛堡,买薯条送鸡翅,咸蛋黄夹心霸王鸡条,薯霸王Plus,霸王小食餐,长艇金枪鱼裸虾堡,百香果菠萝大鲜萃茶",
+  "avg_price": "¥30",
+  "food_series": [
+    "西式快餐",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 07:30-22:00",
+  "phone": "057188790602",
+  "address": "杭州市临平区迎宾路501号余之城生活广场F1",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "5",
+  "kouwei_score": "5.0",
+  "environment_score": "5.0",
+  "server_score": "5.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/21607620.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100g14000000wfetq7E95_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/010161200084if88r05E1_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/010171200084iegaoE803_C_400_400.jpg"
+  ]
+}

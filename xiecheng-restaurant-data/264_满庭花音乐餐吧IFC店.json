@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "满庭花音乐餐吧IFC店",
+  "food": "牛排,御品豆腐,樱桃鹅肝,香烤龙虾,鸭掌,羊排,鲍鱼文武鸭,盐焗野生鲻鱼,红豆年糕配冰激凌,茶香总督鸡",
+  "avg_price": "¥130",
+  "food_series": [
+    "其他江浙菜",
+    "江浙菜"
+  ],
+  "open_hours": "休息中 17:00营业",
+  "phone": "0571-86111799",
+  "address": "浙江省杭州市临平区迎宾路363号迎宾同济中心2幢101室",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/22580296.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100v14000000wu1kw1033_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100714000000wzoh61C2B_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100j14000000wiie89FC9_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100u14000000wiyvbA85B_C_400_400.jpg"
+  ]
+}

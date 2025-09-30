@@ -1,0 +1,33 @@
+{
+  "name": "神纹网咖",
+  "address": " 置鼎时代中心3幢3楼3100号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/d748a74a7c6ef83a4009cdc1d4dc5a202095447.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/67e1e25506aeb32aad5ac2a9c7f7cbe71964283.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/b0d358b595fbbaba9ff10acdf0e945a82022500.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/6b9e1b718d7cc0d164ad9774a9d2e5fc2244380.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁3号线桃花湖公园站D口步行810m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥21/人",
+  "comment_count": "55条",
+  "url": "https://m.dianping.com/shop/H2po8L4tEGrevWlW",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员】19.9到账100网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/78e021c9c6d2ce078f5fbad308500ff6101808.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售3000+"
+    },
+    {
+      "activity_desc": "【新会员】58到账158网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/111716c4cf6588097fd7876c21df20d195352.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "58",
+      "activity_sales": "年售46"
+    }
+  ]
+}

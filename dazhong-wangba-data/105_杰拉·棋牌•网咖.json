@@ -1,0 +1,33 @@
+{
+  "name": "杰拉·棋牌•网咖",
+  "address": " 经济技术开发区下沙镇学林街(北)2-8号文渊大厦3楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/8eb6877d148344108cc09c89e8e0b379168582.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/94c02522ef2dc242b02c6bc2b3b6c9ec2119049.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/482aa206b72fbe8c36e7ec0ea09b57bc1937101.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/0c7c9a2e945dddd3b03ef0312192ec192069172.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1号线高沙路站出入口步行970m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "￥202/人",
+  "comment_count": "1条",
+  "url": "https://m.dianping.com/shop/k8Ks9SgaQBvlo2qT",
+  "activity_list": [
+    {
+      "activity_desc": "全场4080s畅玩5小时",
+      "activity_img_url": "https://p1.meituan.net/dpmerchantpic/e06a803952abae6e05705ee1ad39ec5f112314.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "45",
+      "activity_sales": "暂无"
+    },
+    {
+      "activity_desc": "指定区域畅玩24小时",
+      "activity_img_url": "https://p1.meituan.net/dpmerchantpic/e06a803952abae6e05705ee1ad39ec5f112314.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "50",
+      "activity_sales": "暂无"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "麦稞网咖",
+  "address": " 学林街1739号松合时代商城4号楼1单元2层",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/0a4d3ec7b5aec6e39d9b3429f7324ece644356.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1号线下沙西站B口步行740m",
+  "rank": "暂无",
+  "avg_score": "3.3",
+  "else_score": "暂无",
+  "avg_price": "¥10/人",
+  "comment_count": "19条",
+  "url": "https://m.dianping.com/shop/G3Pntzc3GHEQfLW2",
+  "activity_list": [
+    {
+      "activity_desc": "新会员专享",
+      "activity_img_url": "https://p1.meituan.net/merchantpic/b1dc086d9eb5b5ca954203a7b3722aca45094.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "9",
+      "activity_sales": "年售300+"
+    },
+    {
+      "activity_desc": "新会员专享网费加可乐一瓶",
+      "activity_img_url": "https://p1.meituan.net/merchantpic/b1dc086d9eb5b5ca954203a7b3722aca45094.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "20",
+      "activity_sales": "年售100+"
+    }
+  ]
+}

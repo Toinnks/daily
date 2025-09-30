@@ -1,0 +1,28 @@
+{
+  "name": "剑青电竞",
+  "address": " 胜稼红星嘉园一区6-6号二楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/7117d5d6525a59137ec9beb766e3c343156715.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁9号线乔司南站B口步行1.4km",
+  "rank": "暂无",
+  "avg_score": "3.5",
+  "else_score": "机器:3.7 环境:3.7 服务:3.4 ",
+  "avg_price": "￥2020/人",
+  "comment_count": "80条",
+  "url": "https://m.dianping.com/shop/l2uRX3PSnW12oLnA",
+  "activity_list": [
+    {
+      "activity_desc": "卓威包厢4小时【显卡4080S】",
+      "activity_img_url": "https://p0.meituan.net/digitalqrcode/4bda9ca23d523ab0d85a826814cf03fb1140321.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "51",
+      "activity_sales": "年售100+"
+    },
+    {
+      "activity_desc": "卓威包厢8小时【显卡4080S】",
+      "activity_img_url": "https://p0.meituan.net/digitalqrcode/4bda9ca23d523ab0d85a826814cf03fb1140321.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "91",
+      "activity_sales": "年售28"
+    }
+  ]
+}

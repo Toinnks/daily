@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "京城名门铜锅涮肉火锅龙虾烧烤",
+  "food": "鸳鸯锅,老北京烤鸭,羔羊肉卷,极品毛肚,片皮烤鸭,一级雪花肥牛,炭烤牛蛙,金湖蒜泥龙虾,柳枝羊肉串,精品肥牛",
+  "avg_price": "¥94",
+  "food_series": [
+    "火锅",
+    "小吃",
+    "其他火锅",
+    "小龙虾"
+  ],
+  "open_hours": "休息中 16:00营业",
+  "phone": "0571-89185988",
+  "address": "邱山大街611号名门天地美食广场一楼",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/22582096.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100314000000wkk800A48_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100n14000000whw6cC3AA_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100r14000000wh96rF894_C_400_400.jpg"
+  ]
+}

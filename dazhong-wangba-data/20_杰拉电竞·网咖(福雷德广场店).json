@@ -1,0 +1,33 @@
+{
+  "name": "杰拉电竞·网咖(福雷德广场店)",
+  "address": " 文泽路99号福雷德广场三楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/006a8db7011bd68ae23c36911512fddb1432797.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg",
+    "https://p0.meituan.net/dpmerchantpic/1de53d33428c7e35967770bdf37878fc1386694.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg",
+    "https://p1.meituan.net/dpmerchantpic/7230165ad11ebc394994fa849edad6a91250008.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg",
+    "https://p1.meituan.net/dpmerchantpic/028fb0ffd47d7fc883bd00b20f5e10d81278894.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg"
+  ],
+  "around": "距地铁1号线文泽路站A口步行850m",
+  "rank": "钱塘区网吧/电竞环境榜 · 第2名",
+  "avg_score": "4.8",
+  "else_score": "暂无",
+  "avg_price": "¥30/人",
+  "comment_count": "1961条",
+  "url": "https://m.dianping.com/shop/H119b0IbETp2ncAT",
+  "activity_list": [
+    {
+      "activity_desc": "【大厅畅玩】5小时",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/349eef206f6b6feafdd4c0d887819aeb56787.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "25",
+      "activity_sales": "年售3000+"
+    },
+    {
+      "activity_desc": "【新老通用】550网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/4f7ef61c46c7f8228da5e7d63aaded90141608.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "188",
+      "activity_sales": "年售500+"
+    }
+  ]
+}

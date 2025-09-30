@@ -1,0 +1,34 @@
+{
+  "name": "极速金钻电竞馆",
+  "address": " 25号大街509号15幢108,109商铺",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/1da40467fbf1f1ddbd1519acdd0eebbe1978464.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/21475574077efaf96d3cd2a1201e9dd41098842.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/a344050d0d7849abbc21fd4edaa1b3921444738.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/2fef3416f8d9477da4a22c8278dbf1ec1843867.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/4e3618ad2d43ab7c5733d124dc3fe7402215937.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1号线云水站C口步行480m",
+  "rank": "暂无",
+  "avg_score": "4.0",
+  "else_score": "暂无",
+  "avg_price": "¥33/人",
+  "comment_count": "95条",
+  "url": "https://m.dianping.com/shop/G597SQdRr95rwM60",
+  "activity_list": [
+    {
+      "activity_desc": "通宵（吃鸡区）",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/a5a408a883e664b1f0bb9232729b0ecc1152828.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "50",
+      "activity_sales": "年售11"
+    },
+    {
+      "activity_desc": "通宵套餐（普通区）",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/444e0b358d94a930c24c93c151c32ffd1553251.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "30",
+      "activity_sales": "年售2"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "华莱士全鸡汉堡杭州侨司店",
+  "food": "鸡肉汉堡,秘制烤鸡腿堡,辣味鸡肉卷,鳕鱼排,唐扬鸡块,十翅,脆皮全鸡,豆浆,油条,辣子鸡块",
+  "avg_price": "¥17",
+  "food_series": [
+    "西式快餐",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 09:00-01:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市乔司街道南街30号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "4.5",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/5143097.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/01043120008ery0gnDEBD_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01045120008a7qewwFF4A_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01072120008ervkd8F082_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10060k000000celt601EA_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01071120008ertwch4944_C_400_400.jpg"
+  ]
+}

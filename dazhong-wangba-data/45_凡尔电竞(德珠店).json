@@ -1,0 +1,32 @@
+{
+  "name": "凡尔电竞(德珠店)",
+  "address": " 丁桥镇明珠街269-273号德珠商务中心3幢2楼202室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/e5cbc3a5197e168ad35152749e90750d195854.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/fe78de2d59578e3e8f2d7b968034ddb978357.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/e0671a6313e70dd5d2b2c55c5c8d24c2125433.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁3号线丁桥站A口步行500m",
+  "rank": "上城区网吧/电竞环境榜 · 第6名",
+  "avg_score": "4.3",
+  "else_score": "暂无",
+  "avg_price": "¥22/人",
+  "comment_count": "245条",
+  "url": "https://m.dianping.com/shop/G5n6diZlpt54tBVh",
+  "activity_list": [
+    {
+      "activity_desc": "【卓威600HZ】新会员19.9得100网费",
+      "activity_img_url": "https://p1.meituan.net/digitalqrcode/c3c3a338fc7575a75cda46a86713e540160598.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "【RTX5080】新会员99得388网费",
+      "activity_img_url": "https://p1.meituan.net/digitalqrcode/c3c3a338fc7575a75cda46a86713e540160598.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "99",
+      "activity_sales": "年售200+"
+    }
+  ]
+}

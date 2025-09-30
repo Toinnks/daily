@@ -1,0 +1,34 @@
+{
+  "name": "网佳网咖",
+  "address": " 乾南嘉苑天猫小店旁138-7号2楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/98644dd1309b933b70e2382b14aaf95d225799.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/b81183a7c5a2ed0811e8dc8ab561876e362303.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/030730a606d224d73208be71fc5cc90e139020.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/add31fe9e945a9d04a80e130a147d93f718854.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/4962a2a2e14950a40794cd6d628b652b221644.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线五洲路站A口步行870m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥25/人",
+  "comment_count": "53条",
+  "url": "https://m.dianping.com/shop/G6fkU52r05ZmRjoK",
+  "activity_list": [
+    {
+      "activity_desc": "新会员100网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/b29dfcb5d3b5679318a7797b02281243134316.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "新会员50网费",
+      "activity_img_url": "https://p1.meituan.net/merchantpic/b4b087a70633281a653fb39f3ff44a7e134939.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售800+"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "name": "瑞琪网咖(石塘东路店)",
+  "address": " 石塘东路59室61室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/f39a78cfc4d4b87e3668834d96e20281204939.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/a2e8d977cb25c7118c4cead1e9e26699972321.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/aede919a2b4df2e0e777f79dfc3d0253145027.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥42/人",
+  "comment_count": "30条",
+  "url": "https://m.dianping.com/shop/l2HFSPF188sgSwxu",
+  "activity_list": [
+    {
+      "activity_desc": "【会员】60网费【限新会员首充】",
+      "activity_img_url": "https://p0.meituan.net/digitalqrcode/d62770bd1b8c81a3f0ea498ec5f6daa8441183.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "32",
+      "activity_sales": "年售600+"
+    },
+    {
+      "activity_desc": "【会员】600网费【限新会员首充】",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/4f843b1f364a7e06e1305496cc4f756a172455.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "302",
+      "activity_sales": "年售17"
+    }
+  ]
+}

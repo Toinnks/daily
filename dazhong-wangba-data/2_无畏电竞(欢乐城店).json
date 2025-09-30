@@ -1,0 +1,35 @@
+{
+  "name": "无畏电竞(欢乐城店)",
+  "address": " 欢乐城尚峰轩6号楼2楼248室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/10d0f13ccc5a00cbcf766810138cca6c270701.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/11731c3911de9f3a5bde866b4f7ac907225628.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/28d239d6df17108eef2d96bdbe694edc244961.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/e500453534b96a17edc30280e4f1c07f192424.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/6a18159f1d75bbb1f90c8fcda379b802362349.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/71ddf86bdf3c55ab37ce4307d97d3cdf287152.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线南苑站A口步行350m",
+  "rank": "临平区网吧/电竞热门榜 · 第8名",
+  "avg_score": "4.0",
+  "else_score": "暂无",
+  "avg_price": "¥15/人",
+  "comment_count": "132条",
+  "url": "https://m.dianping.com/shop/laIIVTImrwDGkQM6",
+  "activity_list": [
+    {
+      "activity_desc": "【路人专享】上网4小时+饮品",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/97e1b33c5911a098fac3ecb6faa971cb313261.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "32",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "【路人专享】上网2小时+饮品",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/ff8c084985fe48d870a570d62b36c9d8309668.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "22",
+      "activity_sales": "年售1000+"
+    }
+  ]
+}

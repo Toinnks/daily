@@ -1,0 +1,31 @@
+{
+  "name": "杰拉电竞·网咖(上城区丁桥路侨乐汇店)",
+  "address": " 丁兰街道侨乐汇商业中心3楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/4ce58ae269b8739e0789ec0d4a5eb06a156202.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/028b432e8050f73eff870363ecf37d02285967.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "位于侨乐汇商业中心内",
+  "rank": "上城区网吧/电竞好评榜 · 第3名",
+  "avg_score": "4.6",
+  "else_score": "暂无",
+  "avg_price": "¥10/人",
+  "comment_count": "551条",
+  "url": "https://m.dianping.com/shop/l7By5oEOhITcOd9Q",
+  "activity_list": [
+    {
+      "activity_desc": "新人专享25网费+3小时畅玩",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售5.2万+"
+    },
+    {
+      "activity_desc": "新人专享40网费+3小时畅玩",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售1.2万+"
+    }
+  ]
+}

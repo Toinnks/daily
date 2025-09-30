@@ -1,0 +1,32 @@
+{
+  "name": "杰拉电竞·网咖·台球(杭州钱塘新区东城大厦店)",
+  "address": " 东城大厦5幢商铺15号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/e5c9e308e98863fba5c8eecdf228d9f81833711.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg",
+    "https://p0.meituan.net/dpmerchantpic/4773c0431071d0ffb53dd6a071d5dfb61662712.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg",
+    "https://p0.meituan.net/dpmerchantpic/9bb7032f8f6ca4e816d9de99427e03811616222.png%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20%7Cformat%3Djpeg"
+  ],
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "3.8",
+  "else_score": "暂无",
+  "avg_price": "¥25/人",
+  "comment_count": "776条",
+  "url": "https://m.dianping.com/shop/G1V9HCK4vraEXimw",
+  "activity_list": [
+    {
+      "activity_desc": "【大厅畅玩】5小时",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/349eef206f6b6feafdd4c0d887819aeb56787.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "25",
+      "activity_sales": "年售3000+"
+    },
+    {
+      "activity_desc": "【新老通用】268网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/d427d12e90be1b9512efb5948d18c540140514.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "118",
+      "activity_sales": "年售1000+"
+    }
+  ]
+}

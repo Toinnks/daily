@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "许巷面馆临平店",
+  "food": "爆鱼,肚片,油渣,雪菜香菇面,排骨,鸭头,荷包蛋,鸡爪,大排,青椒香菇面",
+  "avg_price": "暂无",
+  "food_series": [
+    "小吃",
+    "面食"
+  ],
+  "open_hours": "营业中 10:00-22:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市南苑街道南兴路160号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "4.0",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/15642658.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100n0n000000e432u4538_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100b0p000000foay422FC_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0w000000kcr4w4F41_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0v000000julxlBBAF_C_400_400.jpg"
+  ]
+}

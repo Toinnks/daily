@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "五芳斋杭州临平店",
+  "food": "鲜肉小笼,性感魔都小排,荠菜馄饨,大肉粽,招牌豆浆,栗子鲜肉粽,海鲜酱排面,大骨咕嘟锅,阿嬷卤肉饭套餐,外婆红烧肉粽,老味道炸酱面,芝麻麻薯,红烧排骨粽,火腿鲜肉粽,小米黄金粥,大碗外婆饭,牛肉粉丝汤,外婆家的饭简餐,千张牛肉粉丝汤",
+  "avg_price": "¥19",
+  "food_series": [
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 00:00-23:30",
+  "phone": "057189262555",
+  "address": "浙江省杭州市临平区南大街267号1F--006一楼商铺",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.8",
+  "kouwei_score": "4.8",
+  "environment_score": "4.8",
+  "server_score": "4.8",
+  "url": "https://you.ctrip.com/food/hangzhou14/8539086.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/10010k000000cmzdm5523_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0k000000co1dn5CDE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100t0k000000ck7jwCB1C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10070k000000cuqho878C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100i0k000000cdjy48DB2_C_400_400.jpg"
+  ]
+}

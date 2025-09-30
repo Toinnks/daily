@@ -1,0 +1,28 @@
+{
+  "name": "柚c电竞(丁桥天街店)",
+  "address": " 丁城路515号龙湖杭州丁桥天街A栋6F02室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/6cb3c30bda70c111b243a6efbcd22c39219070.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁3号线桃花湖公园站B2口步行490m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥15/人",
+  "comment_count": "87条",
+  "url": "https://m.dianping.com/shop/EDA9kzD27k6bHtAj",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专享】50得200网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/4df28fa623ecba7aa462e977cf3b8443196363.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "50",
+      "activity_sales": "年售300+"
+    },
+    {
+      "activity_desc": "【新人专享】29到账50网费+全场畅玩3小时",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/0537946b7d12c885f462e501ac1ecacb1006812.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售1"
+    }
+  ]
+}

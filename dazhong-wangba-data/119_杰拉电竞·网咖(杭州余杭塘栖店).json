@@ -1,0 +1,28 @@
+{
+  "name": "杰拉电竞·网咖(杭州余杭塘栖店)",
+  "address": " 塘栖镇广济路89号2楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/913ef784b39589dfacd414fabddbac8f366482.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "3.3",
+  "else_score": "机器:3.4 环境:3.3 服务:3.4 ",
+  "avg_price": "¥27/人",
+  "comment_count": "86条",
+  "url": "https://m.dianping.com/shop/HalRwd0QFhivhR0b",
+  "activity_list": [
+    {
+      "activity_desc": "新人专享40网费+3小时畅玩",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售1.2万+"
+    },
+    {
+      "activity_desc": "【新客】40网费+饮品1杯",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/6e7ce71439da6cdec9a548b0c87e4fcb63723.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "30",
+      "activity_sales": "年售2000+"
+    }
+  ]
+}

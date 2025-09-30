@@ -1,0 +1,28 @@
+{
+  "name": "网鱼网咖·电竞(杭州客运中心地铁站店)",
+  "address": " 杭乔路302号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p0.meituan.net/dpmerchantpic/db69d0bc58d8bc572a9429d9c8aedfad329436.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁1/9号线客运中心站E口步行350m",
+  "rank": "暂无",
+  "avg_score": "4.1",
+  "else_score": "机器:3.9 环境:4.2 服务:4.2 ",
+  "avg_price": "¥22/人",
+  "comment_count": "591条",
+  "url": "https://m.dianping.com/shop/H9q9pPPIk5jghZk1",
+  "activity_list": [
+    {
+      "activity_desc": "40网费+1杯手工饮品",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/fb570ea94b8a9c9e92bfda00ea6542cf238160.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "49",
+      "activity_sales": "年售21.8万+"
+    },
+    {
+      "activity_desc": "100网费+1杯手工饮品",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/41cf8e44788e0bee6475584c32c84a4f239079.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "99",
+      "activity_sales": "年售3.6万+"
+    }
+  ]
+}

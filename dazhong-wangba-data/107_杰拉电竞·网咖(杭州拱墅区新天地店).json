@@ -1,0 +1,28 @@
+{
+  "name": "杰拉电竞·网咖(杭州拱墅区新天地店)",
+  "address": " 东文街86号森望地下商城B1层Q1-08、09号商铺（篮球场旁电梯下负一层）",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p1.meituan.net/dpmerchantpic/32297a6da3862572c5ee08a36f0ff740114520.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁3/4号线新天地街站出入口步行370m",
+  "rank": "暂无",
+  "avg_score": "4.6",
+  "else_score": "机器:4.7 环境:4.6 服务:4.5 ",
+  "avg_price": "¥21/人",
+  "comment_count": "1114条",
+  "url": "https://m.dianping.com/shop/G1Nmed2jGaDAkgLY",
+  "activity_list": [
+    {
+      "activity_desc": "新人专享25网费+3小时畅玩",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售5.2万+"
+    },
+    {
+      "activity_desc": "50网费+饮品1杯",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/88941838bf353821846fb29d5da4bada94066.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "50",
+      "activity_sales": "年售800+"
+    }
+  ]
+}

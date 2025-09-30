@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "肯德基塘栖广济店",
+  "food": "喵咪咖啡,超级外送全家桶ST,伴柠伴桔鲜果茶T,劲脆鸡腿堡ST,卷堡双人餐ST,至珍虾堡ST,瘦肉粥辣堡S辣翅餐T,奥堡S辣翅荟蔬汤餐T,新奥尔良烤鸡腿堡STN,香辣鸡腿堡ST",
+  "avg_price": "¥40",
+  "food_series": [
+    "西式快餐",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 08:30-23:00",
+  "phone": "4009200715,0571-86383997",
+  "address": "广济路1号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.3",
+  "kouwei_score": "4.0",
+  "environment_score": "4.3",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/11255939.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0101x120009cqg0w03E1A_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100r0k000000chwxs66BB_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01028120009e3i31lBD88_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10080k000000cim78EB77_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100r0k000000cd46t3BF7_C_400_400.jpg"
+  ]
+}

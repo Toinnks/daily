@@ -1,0 +1,35 @@
+{
+  "name": "杰拉电竞·网咖(中都街店)",
+  "address": " 中都街89-91号2楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/8b12c368bbd6d1f26357883cf65eda9e115025.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/571bff3175faaa1f38750b183b557e0d814975.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/46c4a7365f255125c23c705f87060cd8811990.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/bee9933fabbea125cb633edec2e4bbea914407.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/8b31043d38c0ff34bb4dd15fa88ab994493848.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/03ba9ef62cf68c8423ba5b4920e445071638617.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距中都商业步行街100m",
+  "rank": "暂无",
+  "avg_score": "3.5",
+  "else_score": "暂无",
+  "avg_price": "¥22/人",
+  "comment_count": "493条",
+  "url": "https://m.dianping.com/shop/jSlHjQj7imyza29D",
+  "activity_list": [
+    {
+      "activity_desc": "【福利】大厅任意位置包夜29.9包夜8小时",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/710440bee5353de7bcc20d0f6e8987b577098.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售90+"
+    },
+    {
+      "activity_desc": "新客99得238网费+399礼包",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/a61625bc02688bf97ae0f3ce6673484b77080.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "99",
+      "activity_sales": "年售44"
+    }
+  ]
+}

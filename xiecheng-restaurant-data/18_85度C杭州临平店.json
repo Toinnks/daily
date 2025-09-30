@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "85度C杭州临平店",
+  "food": "雪花奶酥,生日蛋糕,英式奶茶,凯撒大帝,海岩咖啡,海岩奶绿,黑糖玛奇朵,巧克力拿破仑蛋糕,霸王杯一颗柠檬茶,法式奶香片面包,黑森林,杨枝甘露",
+  "avg_price": "¥24",
+  "food_series": [
+    "面包甜点"
+  ],
+  "open_hours": "营业中 07:00-22:30",
+  "phone": "0571-86260559",
+  "address": "东湖街道北大街8号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.6",
+  "environment_score": "4.6",
+  "server_score": "4.6",
+  "url": "https://you.ctrip.com/food/hangzhou14/5143028.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100w0k000000ckpe8C812_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100p0k000000cjh2n7A39_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100o0k000000cijwa4CB7_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10010k000000cstntCD88_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100q0k000000cgh1t8BA5_C_400_400.jpg"
+  ]
+}

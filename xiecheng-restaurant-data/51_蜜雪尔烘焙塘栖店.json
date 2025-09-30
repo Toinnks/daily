@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "蜜雪尔烘焙塘栖店",
+  "food": "提拉米苏,原味方包,胡萝卜奶酪棒,小芝士蛋糕,鲜奶红豆吐司,流心月饼,芒果千层,阿华田胖胖杯,摩卡吸吸乐,杨枝甘露雪崩蛋糕",
+  "avg_price": "¥20",
+  "food_series": [
+    "面包甜点"
+  ],
+  "open_hours": "营业中 07:30-22:00",
+  "phone": "0571-89267796",
+  "address": "浙江省杭州市临平区绿荫街151号水榭花都南门",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "4.0",
+  "environment_score": "5.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/16464766.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100n0n000000e4iwv6FF7_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10060n000000e6c2dE5BE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10050n000000e8229C8D5_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10050n000000e8yh87D90_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100d0n000000e41ep0FA6_C_400_400.jpg"
+  ]
+}

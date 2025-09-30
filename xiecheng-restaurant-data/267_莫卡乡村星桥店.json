@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "莫卡乡村星桥店",
+  "food": "提拉米苏,卡布奇诺,榴莲飘香,黑松露,草莓双层芝士,脏脏包,全麦面包,乳香片,蓝莓芝士,咖啡雪顶,草莓芝士,乳酸菌芝士,天使白面包,云上时光酸奶,土豆城堡,兄弟面包,旋转拿破仑,卡士蜜豆",
+  "avg_price": "¥22",
+  "food_series": [
+    "面包甜点",
+    "西式甜点",
+    "其他甜点"
+  ],
+  "open_hours": "营业中 09:00-22:00",
+  "phone": "0571-85857398",
+  "address": "星桥街道藕花洲大街西段250-5",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "5",
+  "kouwei_score": "5.0",
+  "environment_score": "5.0",
+  "server_score": "5.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/15961690.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0104c120009273k9a4A20_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0101c120009273i39FEC2_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0102f120009273q0k26C8_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0102f120009273q6u2BE0_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0100e120009273mrvE94C_C_400_400.jpg"
+  ]
+}

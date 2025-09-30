@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "老楠头大食堂南大街店",
+  "food": "凉拌木耳,口水鸡,啤酒鸭,凉拌猪耳朵,外婆菜,干锅大虾,玉米炖排骨,皮蛋拌豆腐,咸菜毛豆,梅干菜蒸肉,劲爆茄子,大大白菜,土豆丝,红烧鸡块,凉拌腐竹,凉拌牛肉,红烧鲫鱼,凉拌黄瓜,酸辣土豆丝",
+  "avg_price": "¥22",
+  "food_series": [
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 10:00-13:30",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区南大街326号3幢一楼008、009号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.4",
+  "kouwei_score": "4.4",
+  "environment_score": "4.4",
+  "server_score": "4.4",
+  "url": "https://you.ctrip.com/food/hangzhou14/12361222.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/10010n000000eizncAAD1_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100e0n000000e8bdfE15A_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10020n000000ect2p74B8_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10040n000000e578cF646_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100e0n000000e8h8pB921_C_400_400.jpg"
+  ]
+}

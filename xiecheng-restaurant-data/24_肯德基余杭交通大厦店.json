@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "肯德基余杭交通大厦店",
+  "food": "五味小食拼盘,黄金鸡块,劲爆鸡米花T,皮蛋瘦肉粥T,缤纷小食欢享餐,超级外送全家桶ST,老北京鸡肉卷T,红豆派T,新奥尔良烤鸡腿堡STN,潮汕风味干贝鱼片粥",
+  "avg_price": "¥43",
+  "food_series": [
+    "西式快餐",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 06:30-23:00",
+  "phone": "0571-86165560,4009200715",
+  "address": "浙江省杭州市邱山大街477号余杭交通大厦",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "4.7",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/12496806.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100m0k000000ct9ot71ED_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10010k000000ct98z262C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100p0k000000cilca6511_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10040k000000cd0jpD465_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0106u120008i8v25uB2B7_C_400_400.jpg"
+  ]
+}

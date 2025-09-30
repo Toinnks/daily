@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "张亮麻辣烫九曲营路店",
+  "food": "蟹黄包,细牛面筋,海鲜菇,油面筋,青菜,千张豆皮,海带结,藕片,包心鱼丸,金针菇",
+  "avg_price": "¥24",
+  "food_series": [
+    "小吃",
+    "麻辣烫",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 10:00-22:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区九曲营路213号朗住枫荟郎住枫荟中心1室",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/15975401.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/10021e000001g15oyE2E8_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0g0000007qcvrD834_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100i0k000000cg4tl429E_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100m0k000000cmaai6F19_C_400_400.jpg"
+  ]
+}

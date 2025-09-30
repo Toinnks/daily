@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "好妈妈手擀面将军殿店",
+  "food": "衢州鸭头,三丝干挑面,番茄鸡蛋干挑面,酸辣牛肉面,香辣鸡杂面,爆炒猪肝面,兰溪牛肉面,农家香肠面,好妈妈红烧牛肉面,豆干,黑椒牛肉干挑面",
+  "avg_price": "¥27",
+  "food_series": [
+    "小吃",
+    "面食"
+  ],
+  "open_hours": "营业中 08:00-20:00",
+  "phone": "暂无",
+  "address": "将军殿弄临平一小对面",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.3",
+  "kouwei_score": "4.3",
+  "environment_score": "4.2",
+  "server_score": "4.4",
+  "url": "https://you.ctrip.com/food/hangzhou14/5154028.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100t0k000000cj6s8208F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10080k000000cex386C3F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0101j12000a7f5zcp8D6F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100a0k000000cia66B3DD_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100o0k000000ciwl7E05F_C_400_400.jpg"
+  ]
+}

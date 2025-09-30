@@ -1,0 +1,30 @@
+{
+  "name": "星兔电竞馆(四季青店)",
+  "address": " 华滋科欣四季荟四楼403",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/90f56b50d11368d5f1782d28f64b4c23448505.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁1/9号线客运中心站A口步行1.1km",
+  "rank": "暂无",
+  "avg_score": "4.0",
+  "else_score": "暂无",
+  "avg_price": "¥22/人",
+  "comment_count": "450条",
+  "url": "https://m.dianping.com/shop/l4N8OmlFvEmoSPT0",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专享】新会员充26.9得130+可乐一杯",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/50acf07141f3bc30b42beaf24e9a553264190.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售4000+"
+    },
+    {
+      "activity_desc": "【星兔电竞】会员卡储值",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/fb86aecc6dbc55f1cbaa4a4b2742abff49793.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "4999",
+      "activity_sales": "年售36"
+    }
+  ]
+}

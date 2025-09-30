@@ -1,0 +1,33 @@
+{
+  "name": "鑫诚电竞",
+  "address": " 星灿街66号二层201-204",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/674442a0a82332483d365365313fc1f7296511.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/a1c7fc36396685236b81d0ba31408957139937.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/747b812e5a44429c1d7581d90cdf547b2810514.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/9922cd0137251688958c648867b1ac312537228.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "￥1130/人",
+  "comment_count": "25条",
+  "url": "https://m.dianping.com/shop/EdXJGK9MYsoWNbfO",
+  "activity_list": [
+    {
+      "activity_desc": "【超值优惠】美团新会员39.8抢100网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/4007ed485bb8658591733874585c2270103111.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "39",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "老会员专享30通宵8小时（0：00-08：00）",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/4007ed485bb8658591733874585c2270103111.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "30",
+      "activity_sales": "年售200+"
+    }
+  ]
+}

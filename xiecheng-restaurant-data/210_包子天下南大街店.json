@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "包子天下南大街店",
+  "food": "发糕,韭菜蒸饺,酸辣豆角,酱瓜,自制剁椒,芹菜猪肉手工饺,白菜猪肉手工饺,小炒豆腐渣,紫菜汤,油条",
+  "avg_price": "¥14",
+  "food_series": [
+    "小吃",
+    "面食",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 06:30-14:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区南大街179号101室",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "5",
+  "kouwei_score": "5.0",
+  "environment_score": "5.0",
+  "server_score": "5.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/18658858.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0105m120008t373uj3882_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0106t120008t37wsoFD9E_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0101n120008t34fxz6828_C_400_400.jpg"
+  ]
+}

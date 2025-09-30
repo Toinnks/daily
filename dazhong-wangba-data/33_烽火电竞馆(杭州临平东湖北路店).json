@@ -1,0 +1,33 @@
+{
+  "name": "烽火电竞馆(杭州临平东湖北路店)",
+  "address": " 万悦城南区15幢蜗牛广场227室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/1910353c766c952dcbded6f1616645131401265.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p1.meituan.net/dpmerchantpic/1a4a0d1c62f295c63333b517f961e8731562906.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/49f25956c4ce92aa7f027308b40c7cf71521369.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/19a761daa8132f1ae3d70b58be03a9241995530.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "位于嘉丰万悦城蜗牛广场内",
+  "rank": "暂无",
+  "avg_score": "4.1",
+  "else_score": "暂无",
+  "avg_price": "¥18/人",
+  "comment_count": "313条",
+  "url": "https://m.dianping.com/shop/laKcUtGhsQ5lbGte",
+  "activity_list": [
+    {
+      "activity_desc": "可口可乐.雪碧.芬达《无限续杯》自助",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/b4b2e0ec5294d8a65ee85a1fffe67c29484446.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "5",
+      "activity_sales": "年售2.5万+"
+    },
+    {
+      "activity_desc": "【新会员】58到账158网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/7735c9b0ff9363380ad7ed588ccfd32d505286.png%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "57",
+      "activity_sales": "年售1000+"
+    }
+  ]
+}

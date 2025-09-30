@@ -1,0 +1,30 @@
+{
+  "name": "柒度电竞馆(崇贤上亿旗舰店)",
+  "address": " 崇贤上亿广场4楼401室-1（万达影院旁）",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/60da312be709173bcbb8558e2b7941f8253997.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "位于上亿广场内",
+  "rank": "临平区网吧/电竞好评榜 · 第5名",
+  "avg_score": "4.5",
+  "else_score": "暂无",
+  "avg_price": "¥28/人",
+  "comment_count": "170条",
+  "url": "https://m.dianping.com/shop/k2Dr2YgUMsZFlNoj",
+  "activity_list": [
+    {
+      "activity_desc": "开业特惠《新用户套餐》50到100",
+      "activity_img_url": "https://p1.meituan.net/digitalqrcode/034581418545c389933808ab721d9529214940.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "50",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "大学生专享＞凭借25年准考证核销",
+      "activity_img_url": "https://p0.meituan.net/digitalqrcode/4dd2d1a89eb89ff4258ef71e23b68d9b152948.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "88",
+      "activity_sales": "年售60+"
+    }
+  ]
+}

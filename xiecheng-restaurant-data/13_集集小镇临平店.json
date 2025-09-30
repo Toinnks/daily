@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "集集小镇临平店",
+  "food": "米豆浆,冰豆浆,蜜汁鸡腿,招牌卤肉饭,蛋饼,红烧大排饭,台式香肠蛋饭,蜜烤鸡腿,玉米排骨蛊,猪排鸡排双拼饭,蜜烤鸡腿饭,皮蛋瘦肉粥,牛肉炒面,鸡排香肠双拼饭蒸蛋燕麦豆浆,梅菜扣肉饭蒸蛋古早味红茶,甜豆浆蛋饼",
+  "avg_price": "¥25",
+  "food_series": [
+    "中式快餐",
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 全天营业",
+  "phone": "057186139575",
+  "address": "浙江省杭州市临平区中都街9-11号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.3",
+  "kouwei_score": "4.3",
+  "environment_score": "4.3",
+  "server_score": "4.3",
+  "url": "https://you.ctrip.com/food/hangzhou14/5141752.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100a1g000001h09ew3071_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0k000000cj1nc60D5_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100b0k000000ceeeeB633_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10041g000001gxx69DDC2_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100u1g000001gywv82CE8_C_400_400.jpg"
+  ]
+}

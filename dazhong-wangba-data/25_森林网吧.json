@@ -1,0 +1,34 @@
+{
+  "name": "森林网吧",
+  "address": " 顺风路180号结网邻里中心4F",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/f1e7fbab0c4c9ac632c76a64d87fe3de146667.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/b0fc105046b3eac5642962f6cba613ad371830.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/3009f7f5906314d27db43b429807ea2f508829.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/27c204885942310d6bfb4b5d9056f48a348171.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/24822a08e1e28a9b4b3f3958ad9593c5365045.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线五洲路站C口步行1.4km",
+  "rank": "暂无",
+  "avg_score": "3.6",
+  "else_score": "暂无",
+  "avg_price": "¥26/人",
+  "comment_count": "91条",
+  "url": "https://m.dianping.com/shop/laVug983CCgKuk3L",
+  "activity_list": [
+    {
+      "activity_desc": "老会员特惠100送50得150网费（免费停车）",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/2a636677286e276423057ac7b87c5bbb134251.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "100",
+      "activity_sales": "年售400+"
+    },
+    {
+      "activity_desc": "老会员特惠200送160得360网费（免费停车）",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/2a636677286e276423057ac7b87c5bbb134251.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "200",
+      "activity_sales": "年售100+"
+    }
+  ]
+}

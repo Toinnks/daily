@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "杭州宝鼎开元名都大酒店四季轩中餐厅",
+  "food": "初恋的味道,葱油黄鱼,紫苏爆牛蛙,香炸臭豆腐,玫瑰酱萝卜,刺毛肉圆,大闸蟹,藕带墨鱼仔,冰皮金鱼,一品醉沼虾",
+  "avg_price": "¥89",
+  "food_series": [
+    "江浙菜"
+  ],
+  "open_hours": "休息中 11:00营业",
+  "phone": "0571-86118888",
+  "address": "西界河路宝鼎大厦1栋2楼",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "4.0",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/25057036.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/01053120009v4s0qqC01B_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0100f120009v4qi560BFD_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01028120009v4phh0D1CE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01062120009v4o7hh07D9_C_400_400.jpg"
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "name": "可乐网咖",
+  "address": " 木桥浜路21号1楼105室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "https://p0.meituan.net/dpmerchantpic/e705db11d4035f0f04ea19ec14626ccb431511.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁9号线邱山大街站D口步行750m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥11/人",
+  "comment_count": "15条",
+  "url": "https://m.dianping.com/shop/k9AFwTc6xetyJMDa",
+  "activity_list": [
+    {
+      "activity_desc": "新会员丨冲18等于35网费",
+      "activity_img_url": "https://p1.meituan.net/dpdeal/58de61590c4105fec6ceeec22f701693146914.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "18",
+      "activity_sales": "年售200+"
+    },
+    {
+      "activity_desc": "会员专享",
+      "activity_img_url": "https://p1.meituan.net/dpdeal/077a6bd3ec1ceaa4a78ea93e9514f5fb103113.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "100",
+      "activity_sales": "暂无"
+    }
+  ]
+}

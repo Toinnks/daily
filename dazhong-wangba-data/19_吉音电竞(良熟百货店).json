@@ -1,0 +1,28 @@
+{
+  "name": "吉音电竞(良熟百货店)",
+  "address": " 良熟路良熟生活广场4楼",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p1.meituan.net/dpmerchantpic/5b569cedba3d439b6e7cff5cb675e3e9148616.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "位于良熟生活广场内",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "￥110/人",
+  "comment_count": "50条",
+  "url": "https://m.dianping.com/shop/G4wyXFMrwHhQqvJ2",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员特惠】29得100网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/f2f7e2a2f573a03e39847ca3f70904b094512.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "32",
+      "activity_sales": "年售1000+"
+    },
+    {
+      "activity_desc": "【新会员特惠】99得300网费",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/f2f7e2a2f573a03e39847ca3f70904b094512.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "102",
+      "activity_sales": "年售200+"
+    }
+  ]
+}

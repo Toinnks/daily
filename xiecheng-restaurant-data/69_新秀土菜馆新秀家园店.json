@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "新秀土菜馆新秀家园店",
+  "food": "十三香龙虾,椒盐小龙虾,仔排面,纯生,喜力,精制啤酒,百威,大肠面,劲酒,江小白",
+  "avg_price": "¥50",
+  "food_series": [
+    "江浙菜",
+    "杭帮菜",
+    "农家菜"
+  ],
+  "open_hours": "营业中 10:00-22:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区新秀家园南区72后门",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "4.0",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/13925557.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/1007180000013wg35FF26_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100t170000010s6r35ACE_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s170000010z0m49E3B_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100w170000010y68pE632_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100b14000000x2mkt61DA_C_400_400.jpg"
+  ]
+}

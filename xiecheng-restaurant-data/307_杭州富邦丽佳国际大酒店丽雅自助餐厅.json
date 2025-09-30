@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "杭州富邦丽佳国际大酒店丽雅自助餐厅",
+  "food": "刺身,寿司,点心2,铁板烧,点心,超值下午茶,湖蟹,西瓜,海鲜,菜品",
+  "avg_price": "¥184",
+  "food_series": [
+    "自助餐"
+  ],
+  "open_hours": "休息中 17:30营业",
+  "phone": "0571-86188888-3088",
+  "address": "南苑街道三曹街56号，富邦丽佳国际大酒店30层",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "3.7",
+  "kouwei_score": "3.7",
+  "environment_score": "3.7",
+  "server_score": "3.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/24931278.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/0103g120008ndmxef32F7_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0105w120008nf9qsjB83D_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0103j120008ndo40z8E46_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01005120008ndntdvD4D8_C_400_400.jpg"
+  ]
+}

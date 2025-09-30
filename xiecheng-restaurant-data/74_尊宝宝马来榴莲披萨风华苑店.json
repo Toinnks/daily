@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "尊宝宝马来榴莲披萨风华苑店",
+  "food": "飘香榴莲比萨,香草凤尾虾,柚子茶,香辣至尊比萨,新奥尔良烤鸡肉比萨,苏丹王黄金果肉榴莲比萨,超级豪华比萨,千尊炭烧烟肉,牛腿薯条,烟薰烤肉,新奥尔良烤鸡肉手工披萨,香辣至尊手工披萨",
+  "avg_price": "¥42",
+  "food_series": [
+    "披萨",
+    "其他西餐",
+    "西餐"
+  ],
+  "open_hours": "营业中 09:00-22:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区世纪大道860号(绿城风华苑临街商铺)",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "4.0",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/15099021.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100b0k000000ci5bp0861_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100e0k000000ciiyt9275_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100w0k000000ckviv9803_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100h0k000000cip5v8B26_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100n0k000000chyw242A2_C_400_400.jpg"
+  ]
+}

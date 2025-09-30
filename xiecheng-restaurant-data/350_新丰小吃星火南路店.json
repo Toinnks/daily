@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "新丰小吃星火南路店",
+  "food": "云吞,虾仁馄饨,葱油面,片儿川,红豆汤,千张包,虾肉馄饨,大排粉丝煲,大包子,木耳汤,虾肉小笼包,牛肉粉丝虾肉馄饨,榨菜肉丝面,甜甜圈,大排面,鸭血,排骨面",
+  "avg_price": "¥15",
+  "food_series": [
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 06:00-00:00",
+  "phone": "057189162688",
+  "address": "浙江省杭州市临平区星火南路56号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "4.5",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/8465801.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100q0k000000cjsc161B6_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0102n120008pg9up40EE8_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0103r120008pg831vE3F7_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0105x120008pga3xv99E8_C_400_400.jpg"
+  ]
+}

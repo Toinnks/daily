@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "富邦国际大酒店餐厅",
+  "food": "蛋挞,披萨,车里子蛋糕,燕窝鱼翅羹,哈根达斯,蛋酥,蛋糕,刺身拼盘,布丁",
+  "avg_price": "¥163",
+  "food_series": [
+    "江浙菜",
+    "杭帮菜"
+  ],
+  "open_hours": "暂无",
+  "phone": "0571-89268888",
+  "address": "余杭区 临平世纪大道128号富邦国际大酒店1楼(近汽车南站)",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.6",
+  "kouwei_score": "4.5",
+  "environment_score": "4.5",
+  "server_score": "4.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/5144221.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/01045120008duss67BF2F_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0k000000ccxb8319D_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/01038120009bjzn9jDE7C.webp",
+    "https://dimg04.c-ctrip.com/images/10010k000000cghm22B78_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/0100h120009bjxsbq08AF_C_400_400.jpg"
+  ]
+}

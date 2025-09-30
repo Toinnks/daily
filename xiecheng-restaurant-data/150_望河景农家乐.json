@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "望河景农家乐",
+  "food": "暂无",
+  "avg_price": "暂无",
+  "food_series": [
+    "农家菜"
+  ],
+  "open_hours": "营业中 10:00-20:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市临平区何家弄16号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "2.5",
+  "kouwei_score": "2.5",
+  "environment_score": "2.5",
+  "server_score": "2.5",
+  "url": "https://you.ctrip.com/food/hangzhou14/25012325.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/1A0p1a0000018zxabCC57_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/1A0q1a000001922wl69A8_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/1A0g1a00000191hesF86B_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/1mh3112000e6c4v1v7B86_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/1mh6e12000e6c3vyi49DF_C_400_400.jpg"
+  ]
+}

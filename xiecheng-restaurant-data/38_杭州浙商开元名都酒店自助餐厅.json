@@ -1,0 +1,25 @@
+{
+  "restaurant_name": "杭州浙商开元名都酒店自助餐厅",
+  "food": "冰淇淋,生鱼片,牛排,十三香小龙虾,巧克力慕斯,油爆大虾,现榨果汁,波士顿龙虾,烤鳗鱼寿司,三文鱼,阿拉斯加小龙虾",
+  "avg_price": "¥155",
+  "food_series": [
+    "自助餐",
+    "其他中餐"
+  ],
+  "open_hours": "休息中",
+  "phone": "057188578888",
+  "address": "南苑街道迎宾路535号",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.2",
+  "kouwei_score": "4.1",
+  "environment_score": "4.1",
+  "server_score": "4.1",
+  "url": "https://you.ctrip.com/food/hangzhou14/13918005.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100r1f000001g60ao9B13_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100f0k000000c74rdF8C2_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100u15000000x9g8w541E_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100s0k000000cd320FC1A_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100b15000000xbv7q1BE2_C_400_400.jpg"
+  ]
+}

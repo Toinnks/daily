@@ -1,0 +1,32 @@
+{
+  "name": "王者网咖(红普路店)",
+  "address": " 九堡格畈家园南苑(红普路南)",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/3e74fa34e7a6c179148e362eeb253924466122.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/d9079d63a305c5c32a4253a60c7cf90b501149.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/791692f944f35a3f37de322e9f6b262f425572.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "暂无",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥16/人",
+  "comment_count": "37条",
+  "url": "https://m.dianping.com/shop/H5fXunvMEPeG4tbE",
+  "activity_list": [
+    {
+      "activity_desc": "【新会员专项】新人福利",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/a44f91950490ad44e86d91e8e756bcf3108456.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售900+"
+    },
+    {
+      "activity_desc": "【新会员专享】新人福利",
+      "activity_img_url": "https://img.meituan.net/digitalqrcode/360e130e69a85e1628232afd25d76956105486.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "89",
+      "activity_sales": "年售46"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "restaurant_name": "暂无",
+  "food": "暂无",
+  "avg_price": "¥53",
+  "food_series": [
+    "披萨",
+    "西餐"
+  ],
+  "open_hours": "营业中 10:00-22:00",
+  "phone": "0571-87962781",
+  "address": "北大街8号一层",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "暂无",
+  "kouwei_score": "0",
+  "environment_score": "0",
+  "server_score": "0",
+  "url": "https://you.ctrip.com/food/hangzhou14/22578580.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100814000000wj2nd2DDF_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100h14000000wkg8523D6_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100214000000wpyi966DD_C_400_400.jpg"
+  ]
+}

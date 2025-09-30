@@ -1,0 +1,28 @@
+{
+  "name": "大神DSWK电竞(大咖店)",
+  "address": " 乔司街道南街44号201室",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": "http://p1.meituan.net/dpmerchantpic/347a10d083427d442b1bea37edf416361198183.jpg%40300w_1e_1l%7Cwatermark%3D0.webp",
+  "around": "距地铁9号线乔司站A1口步行760m",
+  "rank": "暂无",
+  "avg_score": "4.3",
+  "else_score": "机器:4.3 环境:4.4 服务:4.3 ",
+  "avg_price": "¥7/人",
+  "comment_count": "1870条",
+  "url": "https://m.dianping.com/shop/G2E35N6paEkLi3rf",
+  "activity_list": [
+    {
+      "activity_desc": "美团大神新会员5小时加20网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/ee514482af094f3ad7c6b9f13e7a20cf95750.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "【老会员】488套餐",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/ee514482af094f3ad7c6b9f13e7a20cf95750.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "488",
+      "activity_sales": "年售16"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "restaurant_name": "三白潭鱼馆南都公寓店",
+  "food": "河虾,土鸡煲,片儿川,本芹三丝,红烧白条,红烧包头鱼,爆炒螺狮,清蒸大白条,清蒸白条鱼尾,毛豆野笋倒笃菜炒杭椒",
+  "avg_price": "暂无",
+  "food_series": [
+    "江浙菜",
+    "杭帮菜",
+    "其他"
+  ],
+  "open_hours": "营业中 09:00-21:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市超峰西路7-9号（南都公寓店）",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4",
+  "kouwei_score": "5.0",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/25033702.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/100s1g000001h64c587D2_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100o1g000001gy2zi4310_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100t1g000001gzagm0520_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100d1g000001gxrf50532_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100c1g000001h1vwu1C83_C_400_400.jpg"
+  ]
+}

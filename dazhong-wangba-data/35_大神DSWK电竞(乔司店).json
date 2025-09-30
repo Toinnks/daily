@@ -1,0 +1,33 @@
+{
+  "name": "大神DSWK电竞(乔司店)",
+  "address": " 城隍中路1号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p1.meituan.net/dpmerchantpic/e0fb593df63de4be877fc698ee78153f3411134.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/9d7eecdcb673d9e5c38b2ebf81a204443363791.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/dpmerchantpic/8704f4b5cdcdc5c36a655d1911037d1e3489259.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20",
+    "https://p0.meituan.net/merchantpic/f1a8c6efff3e815d1780fc9ab302dbf296293.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线乔司站出入口步行810m",
+  "rank": "暂无",
+  "avg_score": "4.5",
+  "else_score": "暂无",
+  "avg_price": "¥22/人",
+  "comment_count": "2759条",
+  "url": "https://m.dianping.com/shop/k5lG0yyDgSUn2kRH",
+  "activity_list": [
+    {
+      "activity_desc": "美团大神新会员5小时加20网费",
+      "activity_img_url": "https://p0.meituan.net/merchantpic/ee514482af094f3ad7c6b9f13e7a20cf95750.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "19",
+      "activity_sales": "年售2000+"
+    },
+    {
+      "activity_desc": "老会员488套餐",
+      "activity_img_url": "https://p0.meituan.net/dpdeal/f14534399a958aa25cd62d48ae3303ea245055.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "485",
+      "activity_sales": "年售50+"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "杰拉电竞馆(杭州临平银泰店)",
+  "address": " 世纪大道西1号临平银泰城地下一层BA13-BA14号",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/913ef784b39589dfacd414fabddbac8f366482.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁9号线临平站D口步行170m",
+  "rank": "临平区网吧/电竞热门榜 · 第4名",
+  "avg_score": "3.3",
+  "else_score": "暂无",
+  "avg_price": "¥36/人",
+  "comment_count": "140条",
+  "url": "https://m.dianping.com/shop/H2XXB6wEir2lGLPa",
+  "activity_list": [
+    {
+      "activity_desc": "会员专享—不限区域包时5小时",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "45",
+      "activity_sales": "年售90+"
+    },
+    {
+      "activity_desc": "会员专享—150得200网费",
+      "activity_img_url": "https://p0.meituan.net/dpmerchantpic/462809657f6b9bacd0c4781a2b8ca99d74473.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "150",
+      "activity_sales": "年售3"
+    }
+  ]
+}

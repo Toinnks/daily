@@ -1,0 +1,30 @@
+{
+  "name": "大神网咖(天都城分店)",
+  "address": " 香榭路16号（黄鹤山地铁站B口步行490米）",
+  "series": "网吧/电竞",
+  "open_hours": "全天营业",
+  "img_url": [
+    "https://p0.meituan.net/dpmerchantpic/01f395a4f461097ab19f16ab3f63f878856960.jpg%401000w_1000h_0e_1l%7Cwatermark%3D1%26%26r%3D1%26p%3D9%26x%3D2%26y%3D2%26relative%3D1%26o%3D20"
+  ],
+  "around": "距地铁3号线黄鹤山站B口步行460m",
+  "rank": "暂无",
+  "avg_score": "暂无",
+  "else_score": "暂无",
+  "avg_price": "¥20/人",
+  "comment_count": "35条",
+  "url": "https://m.dianping.com/shop/G1lyayDHu8t9oeRb",
+  "activity_list": [
+    {
+      "activity_desc": "新老会员4人6人包6小时畅玩",
+      "activity_img_url": "https://p1.meituan.net/dpdeal/dcd5af4f6462b8ab407e0894d67e28ae722558.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "35",
+      "activity_sales": "年售300+"
+    },
+    {
+      "activity_desc": "【大厅通宵场】网咖0到8点通宵+饮料",
+      "activity_img_url": "https://p1.meituan.net/dpdeal/dcd5af4f6462b8ab407e0894d67e28ae722558.jpg%40300w_300h_1e_1c_1l%7Cwatermark%3D0",
+      "activity_price": "29",
+      "activity_sales": "年售11"
+    }
+  ]
+}

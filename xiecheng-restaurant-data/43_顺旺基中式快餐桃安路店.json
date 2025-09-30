@@ -1,0 +1,24 @@
+{
+  "restaurant_name": "顺旺基中式快餐桃安路店",
+  "food": "爆炒花甲,尖椒牛柳,梅干菜四季豆,外婆菜,盐水鸡,茶树菇炒肉,酱椒鱼头,西兰花肉片,葱油烤鸭,炖三鲜,西葫芦肉片,肉末海带丝,辣椒鸡丁,红烧粉皮,香菜牛肉,香干回锅肉,西湖牛肉羹,凉拌黄瓜,花生米,番茄蛋汤",
+  "avg_price": "¥24",
+  "food_series": [
+    "快餐简餐"
+  ],
+  "open_hours": "营业中 08:00-14:00",
+  "phone": "暂无",
+  "address": "浙江省杭州市乔司街道桃安路89号（近航海路）",
+  "desc": "还没有人介绍过这个景点，快来做它的第一个内容贡献者～欢迎投稿给我们。",
+  "avg_score": "4.5",
+  "kouwei_score": "4.5",
+  "environment_score": "4.0",
+  "server_score": "4.0",
+  "url": "https://you.ctrip.com/food/hangzhou14/5153167.html",
+  "img_list": [
+    "https://dimg04.c-ctrip.com/images/10080k000000cfiwa80B4_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/10070k000000cyqv97577_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100l0k000000cjvloDF5C_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100v0k000000ctzke4BA5_C_400_400.jpg",
+    "https://dimg04.c-ctrip.com/images/100h0k000000cffbq09C9_C_400_400.jpg"
+  ]
+}
